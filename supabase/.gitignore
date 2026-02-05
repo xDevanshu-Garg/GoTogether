@@ -1,0 +1,13 @@
+# Supabase local development
+.temp/
+.branches/
+
+# Environment files
+.env
+.env.local
+
+# Generated types
+types/
+
+# Logs
+*.log
